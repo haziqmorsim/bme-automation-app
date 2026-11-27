@@ -6,7 +6,7 @@
             <span class="logo-crop">
 				<img src="/images/bme-logo.png" alt="BME Logo" class="logo" />
 			</span>
-			<span class="brand-name">BME Automation App</span>
+			<span class="brand-name">BME Automation Apps</span>
         </a>
 	</div>
 </header>

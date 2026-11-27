@@ -82,4 +82,19 @@
 		background-color: var(--color-text);
 		color: var(--color-background);
 	}
+
+	@media (max-width: 768px) {
+		.card {
+			gap: 0.75rem;
+			padding: 0.75rem;
+		}
+
+		.card__name {
+			font-size: 1rem;
+		}
+
+		.card__button {
+			padding: 0.5rem 1.25rem;
+		}
+	}
 </style>

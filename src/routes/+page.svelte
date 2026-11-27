@@ -16,7 +16,12 @@
 			name: 'BME e-Logistics App',
 			image: '/images/elogistics-logo.png',
 			link: 'https://bme-elogistics.vercel.app/'
-		}
+		},
+		{
+			name: 'BME e-Meeting App',
+			image: '/images/emeeting-logo.png',
+			link: 'https://bme-emeeting.vercel.app/'
+		},
 	];
 </script>
 
@@ -28,9 +33,18 @@
 
 <style>
 	.apps {
-		display: flex;
-		flex-wrap: wrap;
+		display: grid;
+		grid-template-columns: repeat(4, minmax(0, 1fr));
 		gap: 1.5rem;
 		align-items: stretch;
+		margin-block: auto;
+	}
+
+	@media (max-width: 768px) {
+		.apps {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 1rem;
+			margin-block: 0;
+		}
 	}
 </style>
