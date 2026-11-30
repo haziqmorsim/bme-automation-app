@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>BME Automation App</title>
+	<title>BME Automation Apps</title>
 </svelte:head>
 
 <div class="app">

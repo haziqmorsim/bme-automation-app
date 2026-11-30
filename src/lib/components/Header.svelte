@@ -2,7 +2,7 @@
     <div class="stripe" aria-hidden="true"></div>
 
 	<div class="header-inner">
-		<a class="header-brand" href="/" aria-label="BME Automation App">
+		<a class="header-brand" href="/" aria-label="BME Automation Apps">
             <span class="logo-crop">
 				<img src="/images/bme-logo.png" alt="BME Logo" class="logo" />
 			</span>
