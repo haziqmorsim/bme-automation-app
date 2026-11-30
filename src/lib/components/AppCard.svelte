@@ -85,16 +85,21 @@
 
 	@media (max-width: 768px) {
 		.card {
-			gap: 0.75rem;
-			padding: 0.75rem;
+			min-width: 0;
+			max-width: 100%;
+			gap: 0.5rem;
+			padding: 0.5rem;
 		}
 
 		.card__name {
-			font-size: 1rem;
+			font-size: 0.875rem;
+			line-height: 1.3;
+			overflow-wrap: anywhere;
 		}
 
 		.card__button {
-			padding: 0.5rem 1.25rem;
+			padding: 0.4rem 1rem;
+			font-size: 0.875rem;
 		}
 	}
 </style>

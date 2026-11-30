@@ -38,4 +38,10 @@
 		margin: 0 auto;
 		padding: 2.5rem 1.5rem;
 	}
+
+	@media (max-width: 768px) {
+		.app__main {
+			padding: 1.25rem 1rem;
+		}
+	}
 </style>
